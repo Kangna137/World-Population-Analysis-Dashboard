@@ -1,19 +1,6 @@
-## 📂 Dataset
+# 🌍 World Population Analysis Dashboard
 
-This project uses country-level population and demographic data covering 234 countries and territories.
-
-The dataset includes:
-- Population (2026)
-- Population density
-- Fertility rate
-- Median age
-- Land area
-- Urban population
-- World population share
-
-**Data reference:** [United Nations – World Population Prospects](https://population.un.org/wpp/)
-
-The official UN source provides population estimates and projections for demographic analysis. Additional indicators may require supplementary data sources or data processing.
+An interactive **Power BI dashboard** exploring population patterns, demographic indicators, and geographic differences across **234 countries and territories**.
 
 ## 📊 Dashboard Preview
 
@@ -26,36 +13,71 @@ The official UN source provides population estimates and projections for demogra
 ### 3. Geographic Analysis
 ![Geographic Analysis](Geographic_Analysis.png)
 
-## 🔍 Key Insights
+## 🎯 Project Objectives
 
-- **Population Leaders:** India and China have the largest populations globally.
-- **Population Distribution:** A small group of countries accounts for a substantial share of the world's population.
-- **Fertility vs. Median Age:** The dashboard shows a negative relationship between fertility rates and median age.
-- **Population Density:** Population density varies significantly across countries.
-- **Land Area Comparison:** Countries with larger land areas do not necessarily have higher population density.
+- Explore how population is distributed around the world.
+- Compare demographic indicators across countries.
+- Examine geographic differences such as population density and land area.
+- Present key indicators through interactive Power BI report pages.
 
-## 💡 Conclusion
+## 📂 Dataset
 
-This dashboard provides an interactive overview of global population patterns, demographic indicators, and geographical differences using Power BI.
+The country-level dataset covers 234 countries and territories and includes:
 
-## 🛠️ Tools & Technologies
+- Population (2026)
+- Population density
+- Fertility rate
+- Median age
+- Land area
+- Urban population
+- World population share
 
-- Power BI Desktop
-- Power Query – Data Cleaning and Transformation
-- DAX – Measures and Calculations
-- Data Visualization
-- Exploratory Data Analysis (EDA)
-- Microsoft Excel
+**Data reference:** [United Nations – World Population Prospects](https://population.un.org/wpp/)
 
-## 🚀 How to Run This Project
+The UN source provides population estimates and projections. Some additional demographic indicators may require supplementary sources or data processing; consult the underlying dataset when interpreting individual measures.
+
+## 🔎 Dashboard Pages
+
+| Page | Focus |
+|---|---|
+| World Population Dashboard | Population size and global distribution |
+| Demographic Analysis | Fertility rate, median age, and related indicators |
+| Geographic Analysis | Population density, land area, and geographic comparisons |
+
+## 💡 Key Insights Presented
+
+- India and China are the largest population countries in the dataset.
+- A relatively small group of countries accounts for a substantial share of world population.
+- The dashboard illustrates a negative relationship between fertility rate and median age.
+- Population density varies considerably across countries.
+- Larger land area does not necessarily mean higher population density.
+
+These are exploratory observations from the dashboard, not causal conclusions.
+
+## 🛠️ Tools and Skills
+
+- **Power BI Desktop** – interactive report and dashboard
+- **Power Query** – data cleaning and transformation
+- **DAX** – measures and calculations
+- **Microsoft Excel** – data preparation
+- **Data Analytics** – exploratory analysis and visualization
+
+## 🚀 Open the Dashboard
 
 1. Download `World Population Dashboard.pbix` from this repository.
-2. Install Microsoft Power BI Desktop.
-3. Open the downloaded `.pbix` file in Power BI Desktop.
-4. Explore the three dashboard pages:
-   - World Population Dashboard
-   - Demographic Analysis
-   - Geographic Analysis
-5. Interact with slicers, charts, and filters to explore population trends.
+2. Install [Microsoft Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
+3. Open the PBIX file.
+4. Explore the three report pages and interact with the available slicers, charts, and filters.
 
-**Note:** The dashboard is designed for interactive exploration in Power BI Desktop.
+The report is designed for interactive exploration in Power BI Desktop.
+
+## 📁 Repository Contents
+
+- `World Population Dashboard.pbix` – Power BI report
+- `World_Population_Dashboard.png` – overview screenshot
+- `Demographic_Analysis.png` – demographic page screenshot
+- `Geographic_Analysis.png` – geographic page screenshot
+
+---
+
+This project demonstrates practical work with demographic data, Power Query, DAX, and interactive business intelligence reporting.
